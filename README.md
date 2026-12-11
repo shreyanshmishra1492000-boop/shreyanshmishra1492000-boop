@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shreyansh Mishra</h1>
-<h3 align="center">A passionate Backend & Full-Stack Developer</h3>
+<h3 align="center">A passionate Full-Stack & Backend Developer</h3>
 
 - 🔭 I’m currently working on **Full-Stack Web & GenAI Applications**
 - 🌱 Exploring **FastAPI, REST APIs, and LLM Workflows**
