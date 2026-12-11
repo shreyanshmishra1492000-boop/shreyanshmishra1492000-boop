@@ -1,9 +1,9 @@
-<h1 align="center">Hi 👋, I'm Your Name</h1>
-<h3 align="center">A passionate Backend & Full-Stack Python Developer</h3>
+<h1 align="center">Hi 👋, I'm Shreyansh Mishra</h1>
+<h3 align="center">A passionate Backend & Full-Stack Developer</h3>
 
 - 🔭 I’m currently working on **Full-Stack Web & GenAI Applications**
 - 🌱 Exploring **FastAPI, REST APIs, and LLM Workflows**
-- 📫 How to reach me: **your.email@example.com**
+- 📫 How to reach me: **shreyanshmishra1492000@gmail.com**
 
 ---
 
