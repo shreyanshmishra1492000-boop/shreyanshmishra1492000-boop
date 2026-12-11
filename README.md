@@ -1,16 +1,29 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Your Name</h1>
+<h3 align="center">A passionate Backend & Full-Stack Python Developer</h3>
 
-<!--
-**shreyanshmishra1492000-boop/shreyanshmishra1492000-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I’m currently working on **Full-Stack Web & GenAI Applications**
+- 🌱 Exploring **FastAPI, REST APIs, and LLM Workflows**
+- 📫 How to reach me: **your.email@example.com**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages and Tools:
+<p align="left">
+  <img src="https://githubusercontent.com" alt="python" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="fastapi" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="postgresql" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="javascript" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="html5" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="css3" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="git" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="postman" width="40" height="40"/>
+</p>
+
+---
+
+### 📊 GitHub Stats:
+<p align="center">
+  <img src="https://vercel.app" alt="GitHub Stats" />
+  <br/>
+  <img src="https://vercel.app" alt="Top Languages" />
+</p>
