@@ -9,7 +9,16 @@
 
 ### Languages and Tools:
 <p align="left">
-  <img src="https://skillicons.dev" alt="Tech Stack" />
+  <img src="https://githubusercontent.com" alt="python" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="fastapi" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="postgresql" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="javascript" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="html5" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="css3" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="git" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="postman" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="vscode" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="docker" width="40" height="40"/>
 </p>
 
 ---
